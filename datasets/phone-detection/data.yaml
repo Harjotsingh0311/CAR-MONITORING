@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['phone']
+
+roboflow:
+  workspace: z-jeans-pig
+  project: phone-oldo4
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/z-jeans-pig/phone-oldo4/dataset/1
